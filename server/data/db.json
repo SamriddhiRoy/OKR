@@ -1,0 +1,36 @@
+{
+  "goals": [
+    {
+      "id": "18972a9d-751d-486d-838d-15236b2ac90b",
+      "title": "increase",
+      "description": "",
+      "owner": "sam",
+      "createdAt": "2025-11-17T13:03:55.076Z",
+      "updatedAt": "2025-11-17T13:04:17.301Z",
+      "keyResults": [
+        {
+          "id": "7364196d-68e7-480c-85f8-12d938e5a841",
+          "title": "tjy",
+          "metricType": "number",
+          "target": 100,
+          "current": 0,
+          "unit": "",
+          "weight": 1,
+          "createdAt": "2025-11-17T13:04:07.854Z",
+          "updatedAt": "2025-11-17T13:04:07.854Z"
+        },
+        {
+          "id": "6f75844e-1bc0-4472-b821-4b88a2e278fc",
+          "title": "hjm",
+          "metricType": "number",
+          "target": 100,
+          "current": 0,
+          "unit": "",
+          "weight": 1,
+          "createdAt": "2025-11-17T13:04:17.301Z",
+          "updatedAt": "2025-11-17T13:04:17.301Z"
+        }
+      ]
+    }
+  ]
+}
