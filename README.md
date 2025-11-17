@@ -17,7 +17,8 @@ A tiny, professional OKR tracker to set company goals, add measurable key result
 ## Getting Started
 
 Prerequisites:
-- Node.js 16+ 
+- Node.js 16+
+  
 
 Install and run (two terminals recommended):
 
